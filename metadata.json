@@ -1,0 +1,6 @@
+{
+  "name": "Jarvis Offline",
+  "description": "Offline-first personal AI assistant with on-device FunctionGemma tool calling, voice loop, quick settings tile, and home screen widget.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
